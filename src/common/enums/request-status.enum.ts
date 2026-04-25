@@ -1,0 +1,9 @@
+export enum RequestStatus {
+  PENDING = 'PENDING',
+  APPROVED = 'APPROVED',
+  SYNCED = 'SYNCED',
+  RETRYING = 'RETRYING',
+  REJECTED = 'REJECTED',
+  CANCELLED = 'CANCELLED',
+  FAILED = 'FAILED',
+}

@@ -1,0 +1,5 @@
+export enum OutboxState {
+  PENDING = 'PENDING',
+  COMPLETED = 'COMPLETED',
+  DEAD_LETTERED = 'DEAD_LETTERED',
+}

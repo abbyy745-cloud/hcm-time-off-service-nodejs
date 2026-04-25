@@ -1,0 +1,7 @@
+export enum BalanceSyncState {
+  HEALTHY = 'HEALTHY',
+  STALE = 'STALE',
+  RECONCILING = 'RECONCILING',
+  CONFLICT = 'CONFLICT',
+  MANUAL_REVIEW = 'MANUAL_REVIEW',
+}
